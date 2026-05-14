@@ -1,0 +1,3547 @@
+ VIVA PREPARATION 1 TO 6 PRACTICALS FROM FILE 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Viva preparation practical 1
+
+
+
+Perfect. We’ll do Complete LP-2 Master Preparation focused on practical viva + coding viva + theory asked during practical, with SPPU pattern and high-probability questions first.
+
+MASTER PLAN (Day After Tomorrow Practical)
+
+We’ll cover in this order:
+
+PART A — AI Practical Viva (Highest Priority)
+
+1. DFS + BFS
+
+
+2. A* Algorithm
+
+
+3. Greedy Algorithms
+
+Selection Sort
+
+Prim’s
+
+Kruskal’s
+
+Dijkstra
+
+Job Scheduling
+
+
+
+4. N-Queens (Backtracking + Branch & Bound basics)
+
+
+5. Chatbot
+
+
+6. Expert Systems
+
+
+
+PART B — Cloud Computing Practical Viva
+
+1. Azure / EC2
+
+
+2. Google App Engine / KVM
+
+
+3. Salesforce + Apex
+
+
+4. SaaS + HDFS Mini Project
+
+
+5. Virtualization
+
+
+
+PART C — Emergency Revision
+
+One-night revision sheet
+
+Top 50 viva questions
+
+Trick questions externals ask
+
+
+We’ll start with AI Practical 1: DFS + BFS, because this is compulsory and almost always asked.
+
+PRACTICAL 1: DFS & BFS VIVA PREPARATION
+
+1. What is DFS?
+
+Definition (Exam Answer):
+Depth First Search (DFS) is a graph traversal algorithm that visits a node and explores as deeply as possible before backtracking.
+
+Simple Language:
+
+DFS means:
+
+> “Go deep first, then come back.”
+
+
+
+Example: If graph is:
+
+A → B → D
+|
+C
+
+DFS traversal:
+
+A → B → D → C
+
+because it goes deep first.
+
+
+---
+
+2. What is BFS?
+
+Definition (Exam Answer):
+Breadth First Search (BFS) is a graph traversal algorithm that explores all neighboring nodes level by level before moving deeper.
+
+Simple Language:
+
+BFS means:
+
+> “Visit neighbors first.”
+
+
+
+Example:
+
+A
+   / \
+  B   C
+ / \
+D   E
+
+BFS:
+
+A → B → C → D → E
+
+because it checks level by level.
+
+
+---
+
+3. Difference Between DFS and BFS (VERY IMPORTANT VIVA)
+
+DFS	BFS
+
+Uses Stack/Recursion	Uses Queue
+Goes deep first	Goes level by level
+Less memory	More memory
+May not find shortest path	Finds shortest path in unweighted graph
+
+
+Viva Short Answer:
+
+Sir: Difference between DFS and BFS?
+
+You:
+
+> DFS traverses deeply into graph before backtracking and uses stack or recursion. BFS traverses level by level and uses queue.
+
+
+
+
+---
+
+4. Why did you use recursion in DFS?
+
+Answer:
+
+> Recursion automatically uses stack memory and helps backtracking easily, making DFS implementation simpler.
+
+
+
+
+---
+
+5. Why queue in BFS?
+
+Answer:
+
+> Queue follows FIFO (First In First Out), which helps process nodes level by level.
+
+
+
+
+---
+
+6. Time Complexity
+
+DFS:
+
+O(V+E)
+
+Where:
+
+V = vertices
+
+E = edges
+
+
+BFS:
+
+O(V+E)
+
+
+---
+
+7. Possible External Viva Questions
+
+Q1. What is graph traversal?
+
+Answer:
+
+> Graph traversal is the process of visiting all nodes in a graph.
+
+
+
+
+---
+
+Q2. Why visited set is used?
+
+Answer:
+
+> To avoid revisiting nodes and infinite looping.
+
+
+
+
+---
+
+Q3. What happens if visited set is removed?
+
+Answer:
+
+> Program may enter infinite loop due to repeated node visits.
+
+
+
+
+---
+
+Q4. Which is faster DFS or BFS?
+
+Answer:
+
+> Depends on problem. BFS is better for shortest path, DFS is better for deep searching.
+
+
+
+
+---
+
+Q5. Real-world applications?
+
+DFS Applications:
+
+Maze solving
+
+Path finding
+
+Cycle detection
+
+Topological sorting
+
+
+BFS Applications:
+
+GPS shortest route
+
+Social networking friend suggestions
+
+Web crawling
+
+
+
+---
+
+8. Coding Viva Questions
+
+Why set() used?
+
+> To store visited nodes uniquely.
+
+
+
+Why deque in BFS?
+
+> Because dequeue supports efficient insertion and deletion from both ends.
+
+
+
+Why recursive function in DFS?
+
+> To simplify traversal and backtracking.
+
+
+
+
+---
+
+9. Common Mistakes Sir May Ask
+
+Sir: Why undirected graph?
+
+Answer:
+
+> Because syllabus specifically mentions using undirected graph for traversal.
+
+
+
+
+---
+
+Sir: Can DFS work without recursion?
+
+Answer:
+
+> Yes, using stack data structure.
+
+
+
+
+---
+
+Sir: Can BFS use recursion?
+
+Answer:
+
+> Normally no, because queue-based traversal is preferred.
+
+
+
+
+---
+
+QUICK MEMORY TRICK
+
+DFS
+
+D = Deep
+
+BFS
+
+B = Broad / Breadth / Level
+
+
+---
+
+SUMMARY (Remember These Only)
+
+1. DFS → deep first → stack/recursion
+
+
+2. BFS → level first → queue
+
+
+3. Both complexity = O(V+E)
+
+
+4. visited set prevents loop
+
+
+5. BFS best for shortest path
+
+
+6. DFS best for deep search
+
+
+
+Homework for next message:
+
+Reply: “Continue Practical 2”
+
+Then I’ll teach: A Algorithm complete viva + coding questions + heuristic + why Manhattan distance + expected external questions* (very important).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Viva preparation practical 2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Excellent. Now we’ll do Practical 2: A Algorithm (A Star Algorithm)* — this is very important for viva because externals often ask heuristic, shortest path, and why A*.
+
+PRACTICAL 2 — A* ALGORITHM VIVA PREPARATION
+
+1. What is A* Algorithm?
+
+Exam Definition:
+
+A (A-Star)* is an informed search algorithm used to find the shortest path between a start node and a goal node using a heuristic function.
+
+Simple Language:
+
+It finds:
+
+> Best and shortest path quickly using intelligence (heuristic).
+
+
+
+Unlike BFS/DFS:
+
+DFS searches deeply
+
+BFS searches level-wise
+
+A* searches smartly
+
+
+
+---
+
+2. Why is it called an Informed Search?
+
+Answer:
+
+> Because A* uses extra information called heuristic to decide which path is best.
+
+
+
+Uninformed search = no intelligence
+Informed search = intelligent guessing
+
+
+---
+
+3. Formula of A* (MOST IMPORTANT)
+
+This is the heart of A*.
+
+f(n)=g(n)+h(n)
+
+Where:
+
+g(n)
+
+= Actual cost from start node to current node
+
+h(n)
+
+= Estimated cost from current node to goal node (Heuristic)
+
+f(n)
+
+= Total estimated cost
+
+Viva Line:
+
+> A* selects the path with minimum f(n) value.
+
+
+
+
+---
+
+4. What is Heuristic Function?
+
+Definition:
+
+A heuristic function estimates how close the current node is to the goal node.
+
+Simple Meaning:
+
+It is a smart guess.
+
+Example: If Pune to Mumbai:
+
+actual distance travelled = g(n)
+
+estimated remaining distance = h(n)
+
+
+Total:
+
+f(n) = travelled + remaining
+
+
+---
+
+5. Why Manhattan Distance used?
+
+In your code:
+
+abs(nx - goal_x) + abs(ny - goal_y)
+
+This is called Manhattan Distance.
+
+Definition:
+
+It calculates shortest movement in grid-based pathfinding.
+
+Formula:
+
+|x_1-x_2|+|y_1-y_2|
+
+Why used?
+
+Because movement is:
+
+up
+
+down
+
+left
+
+right
+
+
+No diagonal movement.
+
+
+---
+
+6. Why Open List and Closed List?
+
+Open List
+
+Stores:
+
+> nodes to be explored
+
+
+
+Closed List
+
+Stores:
+
+> already visited nodes
+
+
+
+Viva Answer:
+
+> Open list contains unexplored nodes and closed list prevents revisiting already explored nodes.
+
+
+
+
+---
+
+7. Meaning of Variables in Code
+
+g
+
+Cost from start
+
+h
+
+Heuristic cost
+
+f
+
+Total cost
+
+parent
+
+Stores previous node to reconstruct path
+
+current
+
+Current node being explored
+
+
+---
+
+8. Why parent node used?
+
+Answer:
+
+> Parent node helps reconstruct the final shortest path.
+
+
+
+Example:
+
+A → B → C
+
+C remembers B
+B remembers A
+
+So final path can be traced backward.
+
+
+---
+
+9. Time Complexity
+
+Worst Case:
+
+O(b^d)
+
+Where:
+
+b = branching factor
+
+d = depth
+
+
+But practically faster due to heuristic.
+
+
+---
+
+10. Difference Between BFS and A*
+
+BFS	A*
+
+No heuristic	Uses heuristic
+Explores blindly	Smart exploration
+More time	Faster
+Level-wise	Best path first
+
+
+
+---
+
+11. Why A* Better than DFS/BFS?
+
+Answer:
+
+> Because A* intelligently selects promising paths using heuristic and finds shortest path efficiently.
+
+
+
+
+---
+
+12. Possible Viva Questions (VERY HIGH PROBABILITY)
+
+Q1. What is A* used for?
+
+Answer:
+
+> Used for shortest path finding.
+
+
+
+Applications:
+
+Google Maps
+
+GPS
+
+Games
+
+Robotics
+
+
+
+---
+
+Q2. Why called A-Star?
+
+Answer:
+
+> Because it is an advanced optimal search algorithm.
+
+
+
+
+---
+
+Q3. What happens if h(n)=0 ?
+
+Answer:
+
+> A* becomes Dijkstra algorithm.
+
+
+
+(VERY IMPORTANT TRICK QUESTION)
+
+
+---
+
+Q4. Can A* guarantee shortest path?
+
+Answer:
+
+> Yes, if heuristic is admissible.
+
+
+
+
+---
+
+Q5. What is admissible heuristic?
+
+Answer:
+
+> A heuristic that never overestimates the true shortest cost.
+
+
+
+
+---
+
+Q6. What if obstacle exists?
+
+Answer:
+
+> A* avoids blocked path and searches alternate route.
+
+
+
+
+---
+
+Q7. Why Manhattan distance?
+
+Answer:
+
+> Because movement allowed only in four directions.
+
+
+
+
+---
+
+Q8. What if diagonal movement allowed?
+
+Answer:
+
+> Euclidean distance can be used.
+
+
+
+
+---
+
+13. Real World Applications
+
+GPS Navigation
+
+Finding shortest route
+
+Games
+
+Enemy movement
+
+Robotics
+
+Robot path planning
+
+Delivery Systems
+
+Optimized routing
+
+
+---
+
+14. Coding Viva Questions
+
+Why abs() function used?
+
+> To avoid negative distance.
+
+
+
+Why reverse path?
+
+path[::-1]
+
+Answer:
+
+> Because path is generated from goal to start, so reverse gives start to goal.
+
+
+
+Why continue keyword?
+
+> To skip invalid or blocked nodes.
+
+
+
+
+---
+
+15. External Trick Questions
+
+Sir: Is A* greedy?
+
+Answer:
+
+> A* combines greedy approach and cost-based search.
+
+
+
+
+---
+
+Sir: Difference between Greedy Best First Search and A*?
+
+Answer:
+
+> Greedy uses only h(n), while A* uses g(n)+h(n).
+
+
+
+
+---
+
+QUICK MEMORY TRICK
+
+A*
+
+f = g + h
+
+Think:
+
+Total = Travelled + Remaining
+
+
+---
+
+SUMMARY (Remember Before Viva)
+
+1. A* = informed search
+
+
+2. Finds shortest path
+
+
+3. Formula:
+
+
+
+f(n)=g(n)+h(n)
+
+4. h(n) = heuristic (smart guess)
+
+
+5. Manhattan distance used in grid
+
+
+6. Open list = explore
+
+
+7. Closed list = visited
+
+
+8. h(n)=0 → Dijkstra
+
+
+9. Used in GPS, games, robotics
+
+
+
+Reply: “Continue Practical 3”
+
+Then we’ll do Greedy Algorithms complete viva:
+
+Selection Sort
+
+MST
+
+Prim’s
+
+Kruskal’s
+
+Dijkstra
+
+Job Scheduling
+
+
+(very important because any one can come in your practical).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Viva preparation practical 3
+
+
+
+
+
+
+
+
+
+
+
+
+
+Perfect. Now the most important practical because any one can come.
+
+PRACTICAL 3 — GREEDY ALGORITHM (COMPLETE VIVA)
+
+Your syllabus says:
+
+1. Selection Sort
+
+
+2. Minimum Spanning Tree (MST)
+
+
+3. Single Source Shortest Path
+
+
+4. Job Scheduling Problem
+
+
+5. Prim’s MST
+
+
+6. Kruskal’s MST
+
+
+7. Dijkstra Algorithm
+
+
+
+External can ask anything from all of these, even if only one program comes.
+
+
+---
+
+PART 1 — GREEDY ALGORITHM BASICS
+
+1. What is Greedy Algorithm?
+
+Exam Definition:
+
+A Greedy Algorithm solves a problem by making the best local choice at each step hoping to achieve a global optimum.
+
+Simple Language:
+
+Greedy means:
+
+> Take the best option immediately.
+
+
+
+Example: If hungry: You eat immediately instead of waiting.
+
+That is greedy choice.
+
+
+---
+
+2. Why called Greedy?
+
+Because algorithm:
+
+> chooses best option immediately without thinking too much about future.
+
+
+
+
+---
+
+3. Properties of Greedy Algorithm
+
+1. Greedy Choice Property
+
+Choose best option at each step.
+
+2. Optimal Substructure
+
+Optimal solution can be built from smaller optimal solutions.
+
+
+---
+
+4. Advantages
+
+Fast
+
+Simple
+
+Efficient
+
+Less memory
+
+
+
+---
+
+5. Disadvantages
+
+Does not always give optimal solution
+
+Sometimes local best ≠ global best
+
+
+
+---
+
+PART 2 — SELECTION SORT (VERY IMPORTANT)
+
+What is Selection Sort?
+
+Definition:
+
+Selection sort repeatedly selects the minimum element and places it at correct position.
+
+Working:
+
+Array:
+
+45 11 0 -2
+
+Pass 1: smallest = -2
+
+Swap
+
+Result:
+
+-2 11 0 45
+
+
+---
+
+Why Greedy?
+
+Because:
+
+> every time it selects minimum element immediately.
+
+
+
+
+---
+
+Time Complexity
+
+O(n^2)
+
+
+---
+
+Space Complexity
+
+O(1)
+
+
+---
+
+Viva Questions
+
+Why called Selection Sort?
+
+> Because minimum element is selected every pass.
+
+
+
+Number of passes?
+
+> n−1
+
+
+
+Stable or unstable?
+
+> Unstable sorting.
+
+
+
+In-place?
+
+> Yes.
+
+
+
+
+---
+
+PART 3 — MINIMUM SPANNING TREE (MST)
+
+What is MST?
+
+Definition:
+
+A Minimum Spanning Tree connects all vertices of graph with minimum total edge weight and without cycles.
+
+Conditions:
+
+1. All nodes connected
+
+
+2. No cycle
+
+
+3. Minimum cost
+
+
+
+
+---
+
+Example:
+
+Network cable installation.
+
+Goal: minimum wire cost.
+
+
+---
+
+Applications
+
+Telephone networks
+
+Electricity lines
+
+Computer networking
+
+Road networks
+
+
+
+---
+
+Viva Question
+
+Difference between tree and spanning tree?
+
+Tree → connected graph
+
+Spanning Tree → connects all vertices
+
+
+---
+
+PART 4 — PRIM’S ALGORITHM (VERY HIGH CHANCE)
+
+What is Prim’s Algorithm?
+
+Definition:
+
+Prim’s algorithm is a greedy algorithm used to find MST by selecting minimum edge step-by-step.
+
+Working:
+
+Starts from one node and grows tree.
+
+
+---
+
+Why Greedy?
+
+Because:
+
+> selects minimum weight edge every step.
+
+
+
+
+---
+
+Time Complexity
+
+O(V^2)
+
+
+---
+
+Viva Questions
+
+Difference between Prim and Kruskal?
+
+Prim	Kruskal
+
+Starts from node	Starts from edge
+Vertex based	Edge based
+Dense graph	Sparse graph
+
+
+
+---
+
+Does Prim form cycle?
+
+> No.
+
+
+
+
+---
+
+Why minimum edge chosen?
+
+> To minimize total spanning cost.
+
+
+
+
+---
+
+PART 5 — KRUSKAL’S ALGORITHM
+
+Definition:
+
+Kruskal’s algorithm finds MST by selecting minimum edges without forming cycle.
+
+
+---
+
+Working:
+
+1. Sort edges
+
+
+2. Choose minimum edge
+
+
+3. Avoid cycle
+
+
+4. Repeat
+
+
+
+
+---
+
+Time Complexity
+
+O(ElogE)
+
+
+---
+
+Why union-find used?
+
+Answer:
+
+> To detect cycle.
+
+
+
+
+---
+
+Trick Question
+
+Difference between Prim & Kruskal?
+
+Prim → grows tree
+
+Kruskal → joins edges
+
+
+---
+
+PART 6 — DIJKSTRA ALGORITHM
+
+Definition:
+
+Dijkstra algorithm finds:
+
+> shortest path from one source node to all other nodes.
+
+
+
+
+---
+
+Why Greedy?
+
+Because:
+
+> chooses nearest node every step.
+
+
+
+
+---
+
+Time Complexity
+
+O(V^2)
+
+(or faster with priority queue)
+
+
+---
+
+Difference: Dijkstra vs MST
+
+Dijkstra	MST
+
+Shortest path	Minimum cost tree
+One source	Entire graph
+
+
+
+---
+
+Trick Viva
+
+Is Dijkstra MST algorithm?
+
+Correct answer:
+
+> No, Dijkstra is shortest path algorithm, not MST.
+
+
+
+(VERY IMPORTANT — external may trap)
+
+
+---
+
+What if negative edge exists?
+
+> Dijkstra fails for negative weights.
+
+
+
+
+---
+
+PART 7 — JOB SCHEDULING PROBLEM
+
+Definition:
+
+Job Scheduling maximizes profit by scheduling jobs within deadlines.
+
+
+---
+
+Example:
+
+3 jobs:
+
+Job Deadline Profit
+J1     2       100
+J2     1       50
+J3     2       10
+
+Greedy picks: Highest profit first.
+
+
+---
+
+Why Greedy?
+
+Because:
+
+> highest profit job selected first.
+
+
+
+
+---
+
+Applications
+
+CPU Scheduling
+
+Project management
+
+Production systems
+
+
+
+---
+
+TOP EXTERNAL VIVA QUESTIONS
+
+Q1. Why greedy algorithm?
+
+> To get efficient solution quickly.
+
+
+
+
+---
+
+Q2. Does greedy always work?
+
+> No.
+
+
+
+
+---
+
+Q3. Why Selection Sort greedy?
+
+> Picks minimum element every pass.
+
+
+
+
+---
+
+Q4. Prim or Kruskal better?
+
+> Depends on graph.
+
+
+
+Dense graph → Prim
+Sparse graph → Kruskal
+
+
+---
+
+Q5. Dijkstra use?
+
+> Shortest path.
+
+
+
+
+---
+
+Q6. Why MST important?
+
+> Minimum network cost.
+
+
+
+
+---
+
+Q7. Which algorithm uses priority queue?
+
+> Dijkstra.
+
+
+
+
+---
+
+Q8. Which algorithm avoids cycle?
+
+> Kruskal.
+
+
+
+
+---
+
+SUPER SHORT MEMORY NOTES
+
+Selection Sort
+
+minimum element each pass
+
+Prim
+
+minimum edge from node
+
+Kruskal
+
+minimum edge no cycle
+
+Dijkstra
+
+shortest path
+
+Job Scheduling
+
+maximum profit
+
+
+---
+
+SUMMARY (Remember Before Practical)
+
+1. Greedy = best local choice
+
+
+2. Selection Sort → min element
+
+
+3. MST → minimum total cost
+
+
+4. Prim → starts node-wise
+
+
+5. Kruskal → edge-wise
+
+
+6. Dijkstra → shortest path
+
+
+7. Job Scheduling → maximum profit
+
+
+8. Dijkstra ≠ MST
+
+
+
+Reply: “Continue Practical 4”
+
+Then we’ll do N-Queens + Backtracking + Branch & Bound + Graph Coloring complete viva (VERY HIGH probability for external questions).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Viva preparation practical 4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Excellent. This practical is very important for coding viva because externals love asking Backtracking, Branch & Bound, and why N-Queens works.
+
+PRACTICAL 4 — CONSTRAINT SATISFACTION PROBLEM (CSP)
+
+Using:
+
+Backtracking
+
+Branch and Bound
+
+N-Queens Problem
+
+Graph Coloring Problem
+
+
+
+---
+
+PART 1 — What is CSP?
+
+Definition:
+
+A Constraint Satisfaction Problem (CSP) is a problem where we must find values that satisfy given constraints.
+
+Simple Language:
+
+> Solve problem while following rules.
+
+
+
+Example: N-Queens: Rule:
+
+> Queens must not attack each other.
+
+
+
+Graph Coloring: Rule:
+
+> Adjacent nodes cannot have same color.
+
+
+
+
+---
+
+Components of CSP
+
+1. Variables
+
+Things to assign value.
+
+Example: Queens position
+
+2. Domain
+
+Possible values.
+
+Example: Board positions
+
+3. Constraints
+
+Rules to follow.
+
+Example: Queens cannot attack each other.
+
+
+---
+
+PART 2 — N-QUEENS PROBLEM
+
+What is N-Queens?
+
+Definition:
+
+The N-Queens problem places N queens on an N×N chessboard so that no queen attacks another queen.
+
+
+---
+
+For 4-Queens:
+
+Need: 4 queens on:
+
+4 × 4 board
+
+without attacking each other.
+
+
+---
+
+Queen Attack Rules
+
+Queen attacks:
+
+1. Row
+
+
+2. Column
+
+
+3. Diagonal
+
+
+
+So:
+
+> No two queens in same row, column, diagonal.
+
+
+
+
+---
+
+Example Solution (4-Queens)
+
+0 1 0 0
+0 0 0 1
+1 0 0 0
+0 0 1 0
+
+Meaning queens at:
+
+(0,1)
+(1,3)
+(2,0)
+(3,2)
+
+
+---
+
+Why Backtracking Used?
+
+Definition:
+
+Backtracking tries a solution and if it fails:
+
+> Go back and try another option.
+
+
+
+Example: Wrong queen position?
+
+Undo and retry.
+
+
+---
+
+Simple Language:
+
+> Trial and error intelligently.
+
+
+
+
+---
+
+Working of Backtracking in N-Queens
+
+1. Place queen
+
+
+2. Check safe position
+
+
+3. Move next column
+
+
+4. If fails → backtrack
+
+
+
+
+---
+
+Why Recursive Function Used?
+
+Answer:
+
+> Recursion helps explore all possibilities automatically.
+
+
+
+
+---
+
+What does isSafe() do?
+
+Answer:
+
+Checks:
+
+row
+
+upper diagonal
+
+lower diagonal
+
+
+before placing queen.
+
+
+---
+
+Time Complexity
+
+Worst case:
+
+O(N!)
+
+
+---
+
+PART 3 — BRANCH AND BOUND
+
+Definition:
+
+Branch and Bound is an optimization technique that:
+
+> eliminates useless paths early.
+
+
+
+
+---
+
+Simple Difference:
+
+Backtracking
+
+Try → fail → return
+
+Branch & Bound
+
+Predict bad path early and stop.
+
+
+---
+
+Why Better?
+
+Because:
+
+> reduces unnecessary searching.
+
+
+
+
+---
+
+Viva Question
+
+Difference Between Backtracking & Branch and Bound?
+
+Backtracking	Branch & Bound
+
+Trial and error	Optimization
+Explores more	Prunes bad paths
+Slower	Faster
+
+
+
+---
+
+PART 4 — GRAPH COLORING PROBLEM
+
+Definition:
+
+Assign colors to graph nodes such that:
+
+> adjacent nodes have different colors.
+
+
+
+
+---
+
+Example:
+
+A ---- B
+|      |
+C ---- D
+
+Possible:
+
+A = Red
+B = Blue
+C = Blue
+D = Red
+
+
+---
+
+Constraint:
+
+Neighbor nodes:
+
+> cannot have same color.
+
+
+
+
+---
+
+Applications
+
+Timetable scheduling
+
+Register allocation
+
+Map coloring
+
+Frequency assignment
+
+
+
+---
+
+TOP EXTERNAL VIVA QUESTIONS
+
+Q1. Why called Constraint Satisfaction Problem?
+
+Answer:
+
+> Because solution must satisfy constraints.
+
+
+
+
+---
+
+Q2. Why N-Queens called CSP?
+
+Answer:
+
+> Because queens must satisfy attack constraints.
+
+
+
+
+---
+
+Q3. Why Backtracking?
+
+Answer:
+
+> To explore and undo wrong choices.
+
+
+
+
+---
+
+Q4. Why recursion?
+
+Answer:
+
+> Simplifies repeated exploration.
+
+
+
+
+---
+
+Q5. Can multiple solutions exist?
+
+Answer:
+
+> Yes.
+
+
+
+
+---
+
+Q6. Why isSafe() important?
+
+Answer:
+
+> Prevents invalid queen placement.
+
+
+
+
+---
+
+Q7. Does queen move diagonally?
+
+Answer:
+
+> Yes.
+
+
+
+(External may ask this basic trap)
+
+
+---
+
+Q8. Difference between DFS and Backtracking?
+
+DFS	Backtracking
+
+Traversal	Problem solving
+Visit nodes	Undo wrong choices
+
+
+
+---
+
+Q9. Why Graph Coloring?
+
+Answer:
+
+> To avoid conflicts between adjacent nodes.
+
+
+
+
+---
+
+Q10. Minimum colors required?
+
+Answer: Depends on graph.
+
+
+---
+
+CODING VIVA QUESTIONS
+
+Why board[][] used?
+
+> To represent chessboard.
+
+
+
+
+---
+
+Why value 1?
+
+> Means queen present.
+
+
+
+
+---
+
+Why value 0?
+
+> Empty cell.
+
+
+
+
+---
+
+Why return False?
+
+> No valid placement found.
+
+
+
+
+---
+
+Why backtrack:
+
+board[i][col] = 0
+
+Answer:
+
+> Removes wrongly placed queen.
+
+
+
+(VERY IMPORTANT)
+
+
+---
+
+MEMORY TRICKS
+
+N-Queens
+
+No same:
+
+row
+column
+diagonal
+
+Backtracking
+
+Try → Fail → Undo
+
+Graph Coloring
+
+Adjacent ≠ same color
+
+
+---
+
+SUMMARY (Last Minute Revision)
+
+1. CSP = problem with rules
+
+
+2. N-Queens → queens cannot attack
+
+
+3. Backtracking → try and undo
+
+
+4. Branch & Bound → removes bad path early
+
+
+5. Graph coloring → adjacent colors different
+
+
+6. isSafe() checks row + diagonal
+
+
+7. Complexity:
+
+
+
+O(N!)
+
+8. Backtracking uses recursion
+
+
+
+Reply: “Continue Practical 5”
+
+Then we’ll do Chatbot practical complete viva + coding viva + expected questions (externals ask surprisingly many questions there).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Viva preparation practical 5
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Great. Practical 5 looks easy, but externals often ask logic, functions, loops, chatbot types, and why you used conditions.
+
+PRACTICAL 5 — CHATBOT (ELEMENTARY CHATBOT)
+
+What is a Chatbot?
+
+Definition (Exam Answer)
+
+A chatbot is a software application that interacts with users through text or voice and provides automated responses.
+
+Simple Language:
+
+> A chatbot is a computer program that talks to users.
+
+
+
+Example:
+
+ChatGPT
+
+Siri
+
+Alexa
+
+Customer support bots
+
+
+
+---
+
+What was your practical?
+
+Your practical:
+
+> Elementary Chatbot for customer interaction
+
+
+
+Your chatbot:
+
+Greets user
+
+Asks name
+
+Guesses age
+
+Counts numbers
+
+Asks programming question
+
+Ends conversation
+
+
+
+---
+
+Why called Elementary Chatbot?
+
+Because:
+
+> It performs only basic interaction using predefined rules.
+
+
+
+No machine learning used.
+
+
+---
+
+Types of Chatbots (VERY IMPORTANT)
+
+1. Rule-Based Chatbot
+
+Works using:
+
+> if-else conditions
+
+
+
+Example: Your LP practical chatbot.
+
+
+---
+
+2. AI-Based Chatbot
+
+Uses:
+
+> Artificial Intelligence & Machine Learning
+
+
+
+Example: ChatGPT
+
+
+---
+
+Difference Between Rule-Based and AI Chatbot
+
+Rule-Based	AI-Based
+
+Fixed answers	Smart responses
+Uses conditions	Learns patterns
+Limited conversation	Dynamic conversation
+
+
+
+---
+
+Explain Your Chatbot Code (MOST IMPORTANT)
+
+Your chatbot functions:
+
+1. greet()
+
+Purpose:
+
+> Displays chatbot name and birth year.
+
+
+
+Example:
+
+greet('TE-Chatbot', '2022')
+
+Output:
+
+Hello! My name is TE-Chatbot.
+I was created in 2022.
+
+
+---
+
+2. remind_name()
+
+Purpose:
+
+> Takes user name.
+
+
+
+Uses:
+
+input()
+
+
+---
+
+3. guess_age()
+
+Purpose:
+
+> Guesses age using remainders.
+
+
+
+Uses formula based on:
+
+Chinese Remainder Theorem
+
+(VERY HIGH CHANCE external asks)
+
+Formula:
+
+(rem3\times70+rem5\times21+rem7\times15)\bmod105
+
+
+---
+
+Why modulo 105?
+
+Because:
+
+3\times5\times7=105
+
+
+---
+
+4. count()
+
+Purpose:
+
+> Counts numbers till entered number.
+
+
+
+Uses:
+
+for loop
+
+
+---
+
+5. test()
+
+Purpose:
+
+> Asks MCQ repeatedly until correct answer.
+
+
+
+Uses:
+
+while True
+
+
+---
+
+Why while True used?
+
+Answer:
+
+> To repeatedly ask question until correct answer is entered.
+
+
+
+
+---
+
+Why break used?
+
+Answer:
+
+> To stop loop when correct answer is selected.
+
+
+
+
+---
+
+6. end()
+
+Purpose:
+
+> Ends chatbot politely.
+
+
+
+
+---
+
+IMPORTANT PYTHON QUESTIONS FOR VIVA
+
+What is function?
+
+Answer:
+
+> A function is a reusable block of code that performs a specific task.
+
+
+
+Example:
+
+def greet():
+
+
+---
+
+Why function used?
+
+Answer:
+
+> To reduce repetition and improve readability.
+
+
+
+
+---
+
+What is input()?
+
+Answer:
+
+> Used to take input from user.
+
+
+
+
+---
+
+What is int()?
+
+Answer:
+
+> Converts string to integer.
+
+
+
+
+---
+
+What is print()?
+
+Answer:
+
+> Displays output.
+
+
+
+
+---
+
+Why f-string used?
+
+Example:
+
+print(f"Hello {name}")
+
+Answer:
+
+> Used for formatted output.
+
+
+
+
+---
+
+What is loop?
+
+Answer:
+
+> Repeats statements.
+
+
+
+
+---
+
+Difference between for and while loop?
+
+For	While
+
+Fixed repetition	Condition based
+
+
+
+---
+
+TOP EXTERNAL VIVA QUESTIONS
+
+Q1. What is chatbot?
+
+Answer:
+
+> Program that interacts with user automatically.
+
+
+
+
+---
+
+Q2. Which chatbot type did you implement?
+
+Answer:
+
+> Rule-based chatbot.
+
+
+
+
+---
+
+Q3. Why rule-based?
+
+Answer:
+
+> Because predefined conditions are used.
+
+
+
+
+---
+
+Q4. Is your chatbot intelligent?
+
+Answer:
+
+> No, it uses predefined responses only.
+
+
+
+
+---
+
+Q5. Can chatbot learn automatically?
+
+Answer:
+
+> AI-based chatbot can.
+
+
+
+
+---
+
+Q6. Real-world applications?
+
+Customer support
+
+Banking
+
+Healthcare
+
+E-commerce
+
+
+
+---
+
+Q7. Why functions used?
+
+Answer:
+
+> Modular programming and reuse.
+
+
+
+
+---
+
+Q8. Why while loop?
+
+Answer:
+
+> To repeat until correct answer.
+
+
+
+
+---
+
+Q9. Why input()?
+
+Answer:
+
+> To interact with user.
+
+
+
+
+---
+
+Q10. Why modulo used?
+
+Answer:
+
+> To calculate age correctly using remainders.
+
+
+
+
+---
+
+TRICK QUESTION
+
+Sir:
+
+Is ChatGPT rule-based?
+
+Correct Answer:
+
+> No, ChatGPT is AI-based using machine learning and NLP.
+
+
+
+
+---
+
+MEMORY TRICKS
+
+Chatbot
+
+Talks to user
+
+Rule-Based
+
+if-else
+
+AI Chatbot
+
+learns
+
+while True
+
+repeat until correct
+
+
+---
+
+SUMMARY (Remember Before Viva)
+
+1. Chatbot = automated conversation system
+
+
+2. Your chatbot = rule-based
+
+
+3. Uses functions
+
+
+4. input() takes input
+
+
+5. int() converts number
+
+
+6. while True repeats until correct answer
+
+
+7. break stops loop
+
+
+8. Age logic uses modulo 105
+
+
+9. ChatGPT = AI chatbot
+
+
+
+Reply: “Continue Practical 6”
+
+Then we’ll do Expert System complete viva (all 6 expert systems) — very important because any one can come in practical.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Viva preparation practical 6
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Perfect. This is VERY HIGH PRIORITY because any one of the 6 expert systems can come and externals ask many theory questions here.
+
+PRACTICAL 6 — EXPERT SYSTEM (COMPLETE VIVA)
+
+Your syllabus includes:
+
+1. Information Management
+
+
+2. Hospital/Medical Facilities
+
+
+3. Help Desk Management
+
+
+4. Employee Performance Evaluation
+
+
+5. Stock Market Trading
+
+
+6. Airline Scheduling and Cargo
+
+
+
+Even if one comes in practical, viva can be from all six.
+
+
+---
+
+PART 1 — WHAT IS AN EXPERT SYSTEM?
+
+Definition (Exam Answer)
+
+An Expert System is an AI-based computer system that makes decisions like a human expert using rules and knowledge.
+
+Simple Language:
+
+> Computer system that gives expert advice.
+
+
+
+Example: Doctor advice system.
+
+
+---
+
+Why called Expert System?
+
+Because:
+
+> It behaves like a human expert in a particular domain.
+
+
+
+Examples:
+
+Medical expert
+
+Financial expert
+
+Help desk support
+
+
+
+---
+
+Components of Expert System (VERY IMPORTANT)
+
+1. Knowledge Base
+
+Stores:
+
+> facts and rules
+
+
+
+Example:
+
+If fever + cough → Flu
+
+
+---
+
+2. Inference Engine
+
+Acts as:
+
+> brain of system
+
+
+
+Uses rules to make decisions.
+
+
+---
+
+3. User Interface
+
+Allows:
+
+> user interaction
+
+
+
+Example:
+
+input()
+
+
+---
+
+Working of Expert System
+
+1. User enters information
+
+
+2. System checks rules
+
+
+3. Decision generated
+
+
+4. Advice displayed
+
+
+
+
+---
+
+PART 2 — INFORMATION MANAGEMENT SYSTEM
+
+Purpose
+
+Solves:
+
+File storage issue
+
+Backup problem
+
+Search problem
+
+Security issue
+
+
+Logic:
+
+Uses:
+
+if-elif
+
+based on choice.
+
+
+---
+
+Viva Question
+
+Why integer input used?
+
+Answer:
+
+> User selects numbered option.
+
+
+
+
+---
+
+PART 3 — HOSPITAL / MEDICAL EXPERT SYSTEM
+
+Purpose
+
+Detects possible disease based on symptoms.
+
+Example:
+
+Fever + Cough = Flu
+
+
+---
+
+Why symptoms checked?
+
+Answer:
+
+> To predict disease using rules.
+
+
+
+
+---
+
+Is this accurate diagnosis?
+
+Answer:
+
+> No, only basic prediction.
+
+
+
+(VERY IMPORTANT TRICK QUESTION)
+
+
+---
+
+Real-world Example
+
+Hospital diagnosis software.
+
+
+---
+
+PART 4 — HELP DESK MANAGEMENT
+
+Purpose
+
+Provides technical troubleshooting.
+
+Examples:
+
+Computer not starting
+
+Printer issue
+
+Internet issue
+
+
+
+---
+
+Why expert system?
+
+Because:
+
+> Gives solution automatically.
+
+
+
+
+---
+
+Real-world Example
+
+IT customer support.
+
+
+---
+
+PART 5 — EMPLOYEE PERFORMANCE EVALUATION
+
+Purpose
+
+Evaluates employee performance.
+
+Checks:
+
+Attendance
+
+Work quality
+
+Punctuality
+
+
+
+---
+
+Logic Example
+
+High attendance + excellent work
+= Outstanding
+
+
+---
+
+Why multiple conditions?
+
+Answer:
+
+> To make better decision.
+
+
+
+
+---
+
+PART 6 — STOCK MARKET EXPERT SYSTEM
+
+Purpose
+
+Gives:
+
+Buy
+Sell
+Hold
+
+recommendation.
+
+
+---
+
+Example Rule
+
+Low price + upward trend
+= Buy
+
+
+---
+
+Important Viva
+
+Can this guarantee profit?
+
+Answer:
+
+> No, market is unpredictable.
+
+
+
+(TRICK QUESTION)
+
+
+---
+
+PART 7 — AIRLINE SCHEDULING & CARGO
+
+Purpose
+
+Determines cargo transport method.
+
+Checks:
+
+Cargo weight
+
+Urgency
+
+
+
+---
+
+Example
+
+Heavy + urgent
+= dedicated aircraft
+
+
+---
+
+Why used?
+
+Answer:
+
+> Efficient cargo management.
+
+
+
+
+---
+
+COMMON PROGRAMMING QUESTIONS
+
+Why if-elif used?
+
+Answer:
+
+> To check multiple conditions.
+
+
+
+
+---
+
+Why input()?
+
+Answer:
+
+> To accept user data.
+
+
+
+
+---
+
+Why int()?
+
+Answer:
+
+> Convert number input to integer.
+
+
+
+
+---
+
+Why else block?
+
+Answer:
+
+> Handles unmatched conditions.
+
+
+
+
+---
+
+TOP EXTERNAL VIVA QUESTIONS
+
+Q1. What is expert system?
+
+Answer:
+
+> AI system that provides expert-level decision using rules.
+
+
+
+
+---
+
+Q2. Is expert system intelligent?
+
+Answer:
+
+> Rule-based intelligence only.
+
+
+
+
+---
+
+Q3. Difference between chatbot and expert system?
+
+Chatbot	Expert System
+
+Talks to user	Gives decision
+Interaction	Expert advice
+
+
+
+---
+
+Q4. What are components?
+
+1. Knowledge base
+
+
+2. Inference engine
+
+
+3. User interface
+
+
+
+
+---
+
+Q5. Why rule-based?
+
+Answer:
+
+> Decision based on predefined conditions.
+
+
+
+
+---
+
+Q6. Real-world applications?
+
+Hospitals
+
+Banking
+
+IT support
+
+Finance
+
+Airlines
+
+
+
+---
+
+Q7. Can expert system replace humans?
+
+Answer:
+
+> No, only assists experts.
+
+
+
+
+---
+
+Q8. Why AI?
+
+Answer:
+
+> Mimics expert decision-making.
+
+
+
+
+---
+
+Q9. Which AI technique used?
+
+Answer:
+
+> Rule-based reasoning.
+
+
+
+
+---
+
+Q10. Limitation?
+
+Answer:
+
+> Cannot learn automatically.
+
+
+
+
+---
+
+TRICK QUESTIONS
+
+Sir:
+
+Is ChatGPT an Expert System?
+
+Answer:
+
+> No, ChatGPT is AI-based language model, not traditional rule-based expert system.
+
+
+
+
+---
+
+Sir:
+
+Can expert system learn?
+
+Answer:
+
+> Traditional expert systems cannot learn automatically.
+
+
+
+
+---
+
+MEMORY TRICKS
+
+Expert System
+
+Expert Advice
+
+Knowledge Base
+
+Rules storage
+
+Inference Engine
+
+Decision maker
+
+User Interface
+
+User interaction
+
+
+---
+
+SUPER IMPORTANT 2-MARK QUESTION
+
+Difference between Expert System and Human Expert
+
+Expert System	Human
+
+Fast	Slower
+No emotions	Emotional
+Rule-based	Experience-based
+
+
+
+---
+
+SUMMARY (Last Minute Revision)
+
+1. Expert system = expert advice system
+
+
+2. Components:
+
+Knowledge base
+
+Inference engine
+
+User interface
+
+
+
+3. Rule-based decision making
+
+
+4. Medical system predicts disease
+
+
+5. Stock system → buy/sell/hold
+
+
+6. Airline → cargo scheduling
+
+
+7. Help desk → troubleshooting
+
+
+8. Employee → performance evaluation
+
+
+9. Cannot replace human expert
+
+
+10. Traditional expert system cannot learn
+
+
+
+AI Practicals COMPLETE ✅
+
+Next we should do:
+
+CLOUD COMPUTING PRACTICAL VIVA (Part II LP-2)
+
+Reply: “Start Cloud Viva”
+
+Then I’ll prepare:
+
+Azure vs AWS EC2
+
+Google App Engine
+
+KVM Virtualization
+
+Salesforce + Apex
+
+SaaS + HDFS mini project
+
+Full external viva questions + trick questions + summaries.

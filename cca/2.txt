@@ -1,0 +1,1242 @@
+rapid fire questions 50
+
+
+
+
+
+
+
+
+
+
+
+CLOUD COMPUTING PRACTICAL 5
+
+Mini Project — Setup Your Own Cloud for SaaS over LAN using HDFS
+
+This is the most difficult and highest-viva-weightage practical. External may ask many theory questions even if coding/project is basic.
+
+Your syllabus says:
+
+> Setup your own cloud for Software as a Service (SaaS) over existing LAN and implement file upload/download using HDFS in encrypted form.
+
+
+
+Don’t worry — I’ll make it easy.
+
+
+---
+
+PART 1 — WHAT IS SaaS?
+
+Full Form:
+
+SaaS =
+
+Software as a Service
+
+
+---
+
+Definition (Exam Answer)
+
+SaaS is a cloud service model where software is provided through the internet without local installation.
+
+Simple Language:
+
+> Software runs online.
+
+
+
+Example:
+
+Gmail
+
+Google Docs
+
+Zoom
+
+
+
+---
+
+Why SaaS?
+
+Because:
+
+No installation
+
+Easy updates
+
+Access anywhere
+
+Low maintenance
+
+
+
+---
+
+PART 2 — WHAT IS LAN?
+
+Full Form:
+
+LAN =
+
+Local Area Network
+
+Definition:
+
+Network connecting devices in a small area.
+
+Example: College lab network.
+
+
+---
+
+Why LAN Used?
+
+Because:
+
+> Computers communicate locally.
+
+
+
+Example: Lab PCs connected together.
+
+
+---
+
+PART 3 — WHAT IS HDFS?
+
+Full Form:
+
+HDFS =
+
+Hadoop Distributed File System
+
+(VERY IMPORTANT)
+
+
+---
+
+Definition
+
+HDFS is a distributed storage system used to store large files across multiple computers.
+
+Simple Language:
+
+> Large file split into pieces and stored in different systems.
+
+
+
+
+---
+
+Why HDFS?
+
+Because:
+
+Large storage
+
+Fault tolerance
+
+Distributed system
+
+Fast access
+
+
+
+---
+
+Working of HDFS
+
+Step 1:
+
+File divided into blocks.
+
+Example:
+
+Movie.mp4
+
+becomes:
+
+Block1
+Block2
+Block3
+
+
+---
+
+Step 2:
+
+Stored across different machines.
+
+
+---
+
+Step 3:
+
+Retrieved when needed.
+
+
+---
+
+Components of HDFS
+
+1. NameNode
+
+Acts like:
+
+> manager
+
+
+
+Stores metadata.
+
+
+---
+
+2. DataNode
+
+Stores:
+
+> actual data blocks
+
+
+
+
+---
+
+Viva Answer:
+
+> NameNode manages file system and DataNode stores data.
+
+
+
+(VERY IMPORTANT)
+
+
+---
+
+PART 4 — WHAT WAS YOUR MINI PROJECT?
+
+Goal:
+
+Create own cloud in LAN.
+
+Features:
+
+Upload file
+
+Download file
+
+Encryption
+
+Distributed storage
+
+
+
+---
+
+Working Flow
+
+1. User uploads file
+
+
+2. File divided into blocks
+
+
+3. Blocks encrypted
+
+
+4. Stored in HDFS
+
+
+5. User downloads securely
+
+
+
+
+---
+
+PART 5 — WHAT IS ENCRYPTION?
+
+Definition:
+
+Encryption converts readable data into unreadable form for security.
+
+Example:
+
+Original:
+
+HELLO
+
+Encrypted:
+
+X9$P1
+
+
+---
+
+Why Encryption Used?
+
+Because:
+
+> Protects files from unauthorized access.
+
+
+
+
+---
+
+Decryption
+
+Definition:
+
+Converting encrypted data back to readable format.
+
+
+---
+
+PART 6 — WHY OWN CLOUD?
+
+Because:
+
+Data privacy
+
+Security
+
+Internal access
+
+Cost saving
+
+
+Example: College private cloud.
+
+
+---
+
+PART 7 — WHY DISTRIBUTED STORAGE?
+
+Because:
+
+> data stored in multiple systems improves reliability.
+
+
+
+If one system fails:
+
+> data still available.
+
+
+
+
+---
+
+TOP EXTERNAL VIVA QUESTIONS
+
+Q1. What is SaaS?
+
+Answer:
+
+> Software delivered through internet.
+
+
+
+
+---
+
+Q2. Examples of SaaS?
+
+Answer:
+
+> Gmail, Google Docs, Zoom.
+
+
+
+
+---
+
+Q3. What is LAN?
+
+Answer:
+
+> Local Area Network.
+
+
+
+
+---
+
+Q4. What is HDFS?
+
+Answer:
+
+> Hadoop Distributed File System.
+
+
+
+
+---
+
+Q5. Why HDFS?
+
+Answer:
+
+> Distributed storage of large files.
+
+
+
+
+---
+
+Q6. What is NameNode?
+
+Answer:
+
+> Manages metadata and file system.
+
+
+
+
+---
+
+Q7. What is DataNode?
+
+Answer:
+
+> Stores actual file blocks.
+
+
+
+
+---
+
+Q8. Why encryption?
+
+Answer:
+
+> Data security.
+
+
+
+
+---
+
+Q9. Why divide file into blocks?
+
+Answer:
+
+> Faster distributed storage.
+
+
+
+
+---
+
+Q10. Why own cloud?
+
+Answer:
+
+> Better security and control.
+
+
+
+
+---
+
+TRICK QUESTIONS
+
+Sir:
+
+Can SaaS work offline?
+
+Answer:
+
+> No, internet/network required.
+
+
+
+
+---
+
+Sir:
+
+Is HDFS database?
+
+Answer:
+
+> No, distributed file system.
+
+
+
+
+---
+
+Sir:
+
+Can NameNode store data?
+
+Answer:
+
+> No, metadata only.
+
+
+
+(VERY IMPORTANT TRICK)
+
+
+---
+
+Sir:
+
+What if one DataNode fails?
+
+Answer:
+
+> Data replication prevents loss.
+
+
+
+
+---
+
+MEMORY TRICKS
+
+SaaS
+
+Software online
+
+HDFS
+
+Distributed storage
+
+NameNode
+
+Manager
+
+DataNode
+
+Stores data
+
+Encryption
+
+Secure data
+
+
+---
+
+FINAL CLOUD PRACTICAL SUMMARY
+
+Practical 1
+
+Azure / AWS EC2
+
+Practical 2
+
+Google App Engine / KVM
+
+Practical 3
+
+Salesforce + Apex
+
+Practical 4
+
+Custom Salesforce App
+
+Practical 5
+
+SaaS + HDFS + Own Cloud
+
+
+---
+
+MOST IMPORTANT CLOUD QUESTIONS TO REMEMBER
+
+1. IaaS, PaaS, SaaS
+
+
+2. Azure vs AWS
+
+
+3. EC2 meaning
+
+
+4. GAE = PaaS
+
+
+5. KVM = virtualization
+
+
+6. Salesforce = CRM
+
+
+7. Apex = Java-like language
+
+
+8. HDFS full form
+
+
+9. NameNode vs DataNode
+
+
+10. Encryption purpose
+
+
+
+You are now prepared for LP2 Cloud Practical Viva.
+
+Next step should be:
+
+Rapid Fire 100+ Important External Viva Questions (AI + Cloud LP2)
+
+Reply: “Start Rapid Fire Viva” top 50 questions
+
+
+
+
+
+
+
+Part 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+rapid fire 50 questions part 2 
+
+
+
+
+
+
+
+Perfect. Now we’ll do Rapid Fire Viva Part 2 (Most Dangerous External Questions) — these are the kinds of questions externals ask to confuse students. I’ll give short pass-guaranteed answers.
+
+RAPID FIRE VIVA — PART 2
+
+AI + LP2 Coding + Cloud Trick Questions
+
+
+---
+
+SECTION 1 — DFS & BFS
+
+Q51. What data structure used in DFS?
+
+Answer:
+
+> Stack (recursion internally uses stack).
+
+
+
+
+---
+
+Q52. What data structure used in BFS?
+
+Answer:
+
+> Queue.
+
+
+
+
+---
+
+Q53. Which is faster BFS or DFS?
+
+Answer:
+
+> Depends on problem.
+
+
+
+
+---
+
+Q54. Which guarantees shortest path?
+
+Answer:
+
+> BFS (in unweighted graph).
+
+
+
+
+---
+
+Q55. Can DFS get stuck?
+
+Answer:
+
+> Yes, in deep/infinite search.
+
+
+
+
+---
+
+Q56. Why visited set used?
+
+Answer:
+
+> To avoid revisiting nodes.
+
+
+
+
+---
+
+Q57. What happens if visited not used?
+
+Answer:
+
+> Infinite loop may occur.
+
+
+
+
+---
+
+Q58. BFS uses recursion?
+
+Answer:
+
+> No.
+
+
+
+
+---
+
+Q59. DFS uses recursion?
+
+Answer:
+
+> Yes (mostly).
+
+
+
+
+---
+
+Q60. Full form of BFS and DFS?
+
+Answer:
+
+> Breadth First Search, Depth First Search.
+
+
+
+
+---
+
+SECTION 2 — A* ALGORITHM
+
+Q61. What is g(n)?
+
+Answer:
+
+> Actual cost from start.
+
+
+
+
+---
+
+Q62. What is h(n)?
+
+Answer:
+
+> Estimated cost to goal.
+
+
+
+
+---
+
+Q63. What is f(n)?
+
+f(n)=g(n)+h(n)
+
+Answer:
+
+> Total cost.
+
+
+
+
+---
+
+Q64. Why heuristic used?
+
+Answer:
+
+> Faster search.
+
+
+
+
+---
+
+Q65. Why Manhattan distance?
+
+Answer:
+
+> Movement allowed in four directions.
+
+
+
+
+---
+
+Q66. Why closed list used?
+
+Answer:
+
+> Avoid revisiting nodes.
+
+
+
+
+---
+
+Q67. Why open list used?
+
+Answer:
+
+> Store nodes to explore.
+
+
+
+
+---
+
+Q68. Is A* optimal?
+
+Answer:
+
+> Yes, if heuristic is admissible.
+
+
+
+
+---
+
+Q69. A* application?
+
+Answer:
+
+> GPS and gaming.
+
+
+
+
+---
+
+Q70. Difference between Greedy Best First and A*?
+
+Answer:
+
+> Greedy uses only h(n), A* uses g(n)+h(n).
+
+
+
+
+---
+
+SECTION 3 — GREEDY ALGORITHM
+
+Q71. Why greedy called greedy?
+
+Answer:
+
+> Chooses best option immediately.
+
+
+
+
+---
+
+Q72. Does greedy always give best solution?
+
+Answer:
+
+> No.
+
+
+
+
+---
+
+Q73. Why Selection Sort greedy?
+
+Answer:
+
+> Chooses smallest element every pass.
+
+
+
+
+---
+
+Q74. Time complexity of Selection Sort?
+
+O(n^2)
+
+
+---
+
+Q75. Prim vs Kruskal?
+
+Answer:
+
+> Prim node-based, Kruskal edge-based.
+
+
+
+
+---
+
+Q76. Why cycle avoided in Kruskal?
+
+Answer:
+
+> To maintain tree property.
+
+
+
+
+---
+
+Q77. Why Dijkstra fails with negative edge?
+
+Answer:
+
+> Wrong shortest path calculation.
+
+
+
+
+---
+
+Q78. Application of Dijkstra?
+
+Answer:
+
+> GPS shortest path.
+
+
+
+
+---
+
+Q79. MST full form?
+
+Answer:
+
+> Minimum Spanning Tree.
+
+
+
+
+---
+
+Q80. Purpose of MST?
+
+Answer:
+
+> Minimum network cost.
+
+
+
+
+---
+
+SECTION 4 — N-QUEENS / BACKTRACKING
+
+Q81. Why queen attacks dangerous?
+
+Answer:
+
+> Invalid solution.
+
+
+
+
+---
+
+Q82. Why diagonal checked?
+
+Answer:
+
+> Queen attacks diagonally.
+
+
+
+
+---
+
+Q83. What does backtracking do?
+
+Answer:
+
+> Undo wrong choices.
+
+
+
+
+---
+
+Q84. Why recursion used?
+
+Answer:
+
+> Simplifies repeated exploration.
+
+
+
+
+---
+
+Q85. Time complexity of N-Queens?
+
+O(N!)
+
+
+---
+
+Q86. What is graph coloring?
+
+Answer:
+
+> Assign different colors to adjacent nodes.
+
+
+
+
+---
+
+Q87. Why graph coloring used?
+
+Answer:
+
+> Conflict avoidance.
+
+
+
+
+---
+
+Q88. Application of graph coloring?
+
+Answer:
+
+> Timetable scheduling.
+
+
+
+
+---
+
+Q89. What is CSP?
+
+Answer:
+
+> Constraint Satisfaction Problem.
+
+
+
+
+---
+
+Q90. Why N-Queens is CSP?
+
+Answer:
+
+> Must satisfy constraints.
+
+
+
+
+---
+
+SECTION 5 — CHATBOT / EXPERT SYSTEM
+
+Q91. Which chatbot did you implement?
+
+Answer:
+
+> Rule-based chatbot.
+
+
+
+
+---
+
+Q92. Difference AI chatbot and rule chatbot?
+
+Answer:
+
+> AI learns, rule-based uses fixed conditions.
+
+
+
+
+---
+
+Q93. What is inference engine?
+
+Answer:
+
+> Decision-making component.
+
+
+
+
+---
+
+Q94. What is knowledge base?
+
+Answer:
+
+> Stores facts and rules.
+
+
+
+
+---
+
+Q95. Limitation of expert system?
+
+Answer:
+
+> Cannot learn automatically.
+
+
+
+
+---
+
+SECTION 6 — CLOUD
+
+Q96. Difference SaaS/PaaS/IaaS?
+
+Answer:
+
+SaaS → software
+PaaS → platform
+IaaS → infrastructure
+
+
+---
+
+Q97. Why virtualization?
+
+Answer:
+
+> Better resource utilization.
+
+
+
+
+---
+
+Q98. Why cloud popular?
+
+Answer:
+
+> Scalability and flexibility.
+
+
+
+
+---
+
+Q99. Why encryption in cloud?
+
+Answer:
+
+> Data protection.
+
+
+
+
+---
+
+Q100. Biggest advantage of cloud?
+
+Answer:
+
+> Access anywhere.
+
+
+
+
+---
+
+EXTERNAL’S FAVORITE FINAL QUESTION
+
+“Explain your favorite practical.”
+
+Safe answer:
+
+> I am comfortable with A* Algorithm and Expert System because they demonstrate intelligent decision-making in AI and practical real-world problem solving.
+
+
+
+(Strong answer in viva)
+
+SUMMARY
+
+Today you covered: ✅ Top 100 viva questions
+✅ Trick questions
+✅ Coding viva
+✅ Cloud viva
+✅ AI viva
+✅ Pass-guaranteed answers
+
+You are now at a strong practical-viva level for LP2.
+
+Next useful thing: “Mock Viva” — I’ll ask you exactly like an external examiner and train you for answers.
+
+
+Viva rapid fire top 50 questions
+ Part 2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

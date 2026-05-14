@@ -1,0 +1,2920 @@
+viva prep pr 1 to 5 - 7b to 11 from file but cc only not 
+
+
+
+
+
+
+
+
+
+
+
+
+Perfect. We’ll do this step-by-step exactly for LP2 viva, focusing on high-probability external questions, easy memory tricks, and what you actually need to say in viva.
+
+CLOUD COMPUTING PRACTICAL VIVA — PRACTICAL 1
+
+Case Study on Microsoft Azure OR Amazon EC2
+
+First we’ll cover Practical 1.
+
+Your syllabus says:
+
+> Case study on Microsoft Azure OR Amazon EC2
+
+
+
+External can ask from both, so prepare both.
+
+
+---
+
+PART 1 — WHAT IS CLOUD COMPUTING?
+
+Definition (Most Important)
+
+Cloud Computing is the delivery of computing services such as:
+
+Storage
+
+Servers
+
+Databases
+
+Networking
+
+Software
+
+
+over the internet.
+
+Simple Language:
+
+> Using computer resources through internet instead of your own device.
+
+
+
+Example:
+
+Google Drive
+
+Gmail
+
+AWS
+
+Azure
+
+
+
+---
+
+Why Cloud Computing?
+
+Because:
+
+Less hardware cost
+
+Easy access
+
+Scalable
+
+Flexible
+
+
+
+---
+
+Characteristics of Cloud Computing (VERY IMPORTANT)
+
+1. On-Demand Service
+
+Resources available anytime.
+
+Example: Create VM instantly.
+
+
+---
+
+2. Broad Network Access
+
+Accessible from anywhere.
+
+
+---
+
+3. Resource Pooling
+
+Many users share same resources.
+
+
+---
+
+4. Rapid Elasticity
+
+Can increase/decrease resources quickly.
+
+Example: More storage.
+
+
+---
+
+5. Measured Service
+
+Pay only for usage.
+
+
+---
+
+PART 2 — CLOUD SERVICE MODELS
+
+(VERY HIGH CHANCE IN VIVA)
+
+1. IaaS — Infrastructure as a Service
+
+Provides:
+
+Server
+
+Storage
+
+Networking
+
+Virtual machines
+
+
+Examples:
+
+Amazon Web Services EC2, Microsoft VM
+
+Example:
+
+Renting computer hardware online.
+
+
+---
+
+2. PaaS — Platform as a Service
+
+Provides:
+
+Development platform
+
+Runtime environment
+
+
+Example: Google App Engine
+
+Example:
+
+Ready kitchen to cook.
+
+
+---
+
+3. SaaS — Software as a Service
+
+Provides software through internet.
+
+Examples:
+
+Gmail
+
+Google Docs
+
+
+Example:
+
+Using software without installation.
+
+
+---
+
+Memory Trick
+
+IaaS → Infrastructure
+PaaS → Platform
+SaaS → Software
+
+
+---
+
+PART 3 — MICROSOFT AZURE
+
+What is Azure?
+
+Definition:
+
+Azure is a cloud computing platform developed by Microsoft.
+
+It helps:
+
+> build, deploy, and manage applications.
+
+
+
+
+---
+
+Services of Azure
+
+1. Virtual Machines
+
+Creates virtual computers.
+
+
+---
+
+2. Azure Storage
+
+Cloud data storage.
+
+
+---
+
+3. SQL Azure
+
+Database service.
+
+
+---
+
+4. Networking
+
+Cloud networking.
+
+
+---
+
+Advantages of Azure
+
+Scalable
+
+Secure
+
+Microsoft integration
+
+Easy deployment
+
+
+
+---
+
+Real Use
+
+Companies host websites on Azure.
+
+
+---
+
+PART 4 — AMAZON EC2
+
+What is EC2?
+
+Full Form:
+
+Elastic Compute Cloud
+
+Definition:
+
+EC2 is a web service provided by:
+
+Amazon Web Services
+
+for running virtual servers.
+
+
+---
+
+Why called Elastic?
+
+Because:
+
+> resources can increase/decrease dynamically.
+
+
+
+
+---
+
+Features of EC2
+
+1. Virtual Servers
+
+Called instances.
+
+
+---
+
+2. Flexible Scaling
+
+Increase RAM/CPU anytime.
+
+
+---
+
+3. Pay-as-you-go
+
+Pay only for usage.
+
+
+---
+
+4. Security
+
+Uses security groups.
+
+
+---
+
+Example
+
+Hosting website on cloud.
+
+
+---
+
+AZURE VS AWS EC2 (VERY IMPORTANT)
+
+Azure	AWS EC2
+
+Microsoft	Amazon
+Azure VM	EC2 instance
+Strong Windows support	Large cloud ecosystem
+
+
+
+---
+
+TOP EXTERNAL VIVA QUESTIONS
+
+Q1. What is cloud computing?
+
+Answer:
+
+> Delivery of computing resources over internet.
+
+
+
+
+---
+
+Q2. Why cloud?
+
+Answer:
+
+> Cost-effective and scalable.
+
+
+
+
+---
+
+Q3. What are service models?
+
+Answer:
+
+> IaaS, PaaS, SaaS.
+
+
+
+
+---
+
+Q4. What is Azure?
+
+Answer:
+
+> Microsoft cloud platform.
+
+
+
+
+---
+
+Q5. What is EC2?
+
+Answer:
+
+> Elastic Compute Cloud for virtual servers.
+
+
+
+
+---
+
+Q6. Why elastic?
+
+Answer:
+
+> Resources can scale dynamically.
+
+
+
+
+---
+
+Q7. Difference between Azure and AWS?
+
+Answer:
+
+> Azure by Microsoft, AWS by Amazon.
+
+
+
+
+---
+
+Q8. What is virtualization?
+
+Answer:
+
+> Creating virtual version of computer resources.
+
+
+
+
+---
+
+Q9. Examples of SaaS?
+
+Answer:
+
+> Gmail, Google Docs.
+
+
+
+
+---
+
+Q10. Example of IaaS?
+
+Answer:
+
+> AWS EC2.
+
+
+
+
+---
+
+TRICK QUESTIONS
+
+Sir:
+
+Is Google Drive cloud computing?
+
+Answer:
+
+> Yes.
+
+
+
+
+---
+
+Sir:
+
+Can cloud work without internet?
+
+Answer:
+
+> No.
+
+
+
+
+---
+
+Sir:
+
+Is EC2 a database?
+
+Answer:
+
+> No, it is virtual server service.
+
+
+
+
+---
+
+MEMORY TRICKS
+
+EC2
+
+Virtual machine on AWS
+
+Azure
+
+Microsoft cloud
+
+SaaS
+
+Software online
+
+PaaS
+
+Platform for development
+
+IaaS
+
+Infrastructure
+
+
+---
+
+SUMMARY (Last Minute Revision)
+
+1. Cloud = internet-based computing
+
+
+2. Service models:
+
+IaaS
+
+PaaS
+
+SaaS
+
+
+
+3. Azure = Microsoft cloud
+
+
+4. EC2 = virtual server service
+
+
+5. Elastic = scalable
+
+
+6. Virtualization = virtual machine creation
+
+
+7. Pay-as-you-go model
+
+
+
+Reply: “Continue Cloud Practical 2”
+
+Then we’ll do:
+
+Google App Engine + KVM Virtualization
+
+(VERY IMPORTANT for external viva).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Viva preparation cloud  practical 2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CLOUD COMPUTING PRACTICAL 2
+
+Installation & Configuration of Google App Engine OR KVM Virtualization
+
+Your syllabus says:
+
+> Google App Engine OR KVM Virtualization
+
+
+
+External may ask from both, so prepare both.
+
+
+---
+
+PART 1 — GOOGLE APP ENGINE (GAE)
+
+What is Google App Engine?
+
+Definition (Exam Answer)
+
+Google App Engine (GAE) is a Platform as a Service (PaaS) provided by Google for developing and hosting web applications.
+
+Simple Language:
+
+> It allows developers to run applications on Google Cloud without managing servers.
+
+
+
+
+---
+
+Why Use Google App Engine?
+
+Because:
+
+No server management
+
+Automatic scaling
+
+Fast deployment
+
+Secure
+
+
+
+---
+
+Why is it PaaS?
+
+Because:
+
+> It provides platform and environment for app development.
+
+
+
+Developer only writes code.
+
+Google handles:
+
+Server
+
+Storage
+
+Scaling
+
+Security
+
+
+
+---
+
+Features of Google App Engine
+
+1. Automatic Scaling
+
+App automatically handles traffic.
+
+
+---
+
+2. No Server Management
+
+No need to manage hardware.
+
+
+---
+
+3. Secure Platform
+
+Google security used.
+
+
+---
+
+4. Multi-language Support
+
+Supports:
+
+Python
+
+Java
+
+PHP
+
+Node.js
+
+
+
+---
+
+Steps to Install Google App Engine (Viva Friendly)
+
+1. Create Google Cloud account
+
+
+2. Install Google Cloud SDK
+
+
+3. Create App Engine project
+
+
+4. Configure environment
+
+
+5. Deploy application
+
+
+
+
+---
+
+Real World Example
+
+Website hosting.
+
+Example: E-commerce website.
+
+
+---
+
+TOP VIVA QUESTIONS — GAE
+
+Q1. What is Google App Engine?
+
+Answer:
+
+> A PaaS platform by Google for hosting web applications.
+
+
+
+
+---
+
+Q2. Why PaaS?
+
+Answer:
+
+> Because it provides ready platform for development.
+
+
+
+
+---
+
+Q3. Need server management?
+
+Answer:
+
+> No.
+
+
+
+
+---
+
+Q4. Main benefit?
+
+Answer:
+
+> Automatic scaling.
+
+
+
+
+---
+
+Q5. Supported languages?
+
+Answer:
+
+> Python, Java, PHP, Node.js.
+
+
+
+
+---
+
+PART 2 — KVM VIRTUALIZATION
+
+Full Form
+
+KVM = Kernel-based Virtual Machine
+
+(VERY IMPORTANT)
+
+
+---
+
+What is KVM?
+
+Definition:
+
+KVM is an open-source virtualization technology in Linux that allows multiple virtual machines to run on one system.
+
+Simple Language:
+
+> One computer behaves like many computers.
+
+
+
+
+---
+
+What is Virtualization?
+
+Definition:
+
+Creating virtual versions of:
+
+Server
+
+OS
+
+Storage
+
+Network
+
+
+
+---
+
+Example:
+
+One laptop running:
+
+Windows
+
+Ubuntu
+
+Kali Linux
+
+
+simultaneously.
+
+
+---
+
+Why Virtualization Used?
+
+Because:
+
+Saves cost
+
+Better resource utilization
+
+Multiple OS support
+
+Isolation
+
+
+
+---
+
+Types of Virtualization
+
+1. Full Virtualization
+
+Complete virtual machine.
+
+Example: VMware
+
+
+---
+
+2. Para Virtualization
+
+Guest OS modified.
+
+Example: Xen
+
+
+---
+
+3. Hardware Virtualization
+
+Hardware resources virtualized.
+
+
+---
+
+Features of KVM
+
+Open source
+
+Linux-based
+
+High performance
+
+Secure
+
+Multiple VMs support
+
+
+
+---
+
+Steps to Install KVM (Simple Viva Answer)
+
+1. Install Linux
+
+
+2. Install KVM package
+
+
+3. Install Virtual Machine Manager
+
+
+4. Create virtual machine
+
+
+5. Configure OS
+
+
+
+
+---
+
+Difference Between VM and Physical Machine
+
+Virtual Machine	Physical Machine
+
+Virtual	Real hardware
+Shared resources	Dedicated hardware
+
+
+
+---
+
+VERY IMPORTANT DIFFERENCE
+
+Virtualization vs Cloud Computing
+
+Virtualization	Cloud Computing
+
+Creates VMs	Internet service
+Technology	Service model
+
+
+Easy Memory:
+
+> Cloud uses virtualization.
+
+
+
+(VERY IMPORTANT)
+
+
+---
+
+TOP EXTERNAL VIVA QUESTIONS
+
+Q1. What is GAE?
+
+Answer:
+
+> Platform as a Service for deploying apps.
+
+
+
+
+---
+
+Q2. Why GAE used?
+
+Answer:
+
+> Easy app deployment without server management.
+
+
+
+
+---
+
+Q3. What is KVM?
+
+Answer:
+
+> Kernel-based Virtual Machine in Linux.
+
+
+
+
+---
+
+Q4. What is virtualization?
+
+Answer:
+
+> Creating virtual version of computer resources.
+
+
+
+
+---
+
+Q5. Why virtualization?
+
+Answer:
+
+> Better resource utilization and cost reduction.
+
+
+
+
+---
+
+Q6. Types of virtualization?
+
+Answer:
+
+> Full, Para, Hardware.
+
+
+
+
+---
+
+Q7. Difference cloud and virtualization?
+
+Answer:
+
+> Virtualization creates VMs while cloud provides services.
+
+
+
+
+---
+
+Q8. Is KVM open source?
+
+Answer:
+
+> Yes.
+
+
+
+
+---
+
+Q9. Can multiple OS run together?
+
+Answer:
+
+> Yes, using virtualization.
+
+
+
+
+---
+
+Q10. What OS supports KVM?
+
+Answer:
+
+> Linux.
+
+
+
+
+---
+
+TRICK QUESTIONS
+
+Sir:
+
+Is virtualization cloud computing?
+
+Correct Answer:
+
+> No, virtualization is a technology used inside cloud computing.
+
+
+
+
+---
+
+Sir:
+
+Can cloud exist without virtualization?
+
+Answer:
+
+> Difficult, because virtualization is core technology of cloud.
+
+
+
+
+---
+
+Sir:
+
+Is Google App Engine IaaS?
+
+Answer:
+
+> No, it is PaaS.
+
+
+
+
+---
+
+MEMORY TRICKS
+
+GAE
+
+Google + PaaS
+
+KVM
+
+Linux virtualization
+
+Virtualization
+
+One computer → many virtual computers
+
+
+---
+
+SUMMARY (Last Minute Revision)
+
+1. Google App Engine = PaaS
+
+
+2. Used for app deployment
+
+
+3. Automatic scaling
+
+
+4. KVM = Kernel-based Virtual Machine
+
+
+5. Virtualization = virtual computers
+
+
+6. Multiple OS can run together
+
+
+7. KVM works on Linux
+
+
+8. Cloud uses virtualization
+
+
+
+Reply: “Continue Cloud Practical 3”
+
+Then we’ll do:
+
+Salesforce + Apex Programming + full viva questions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Viva preparation cloud practical 3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CLOUD COMPUTING PRACTICAL 3
+
+Creating an Application in Salesforce.com using Apex Programming Language
+
+This practical is very important for viva because many students only remember the steps and forget the theory. Externals often ask:
+
+> “What is Salesforce?”
+“Why Apex?”
+“Difference between SaaS and Salesforce?”
+
+
+
+
+---
+
+PART 1 — WHAT IS SALESFORCE?
+
+Definition (Exam Answer)
+
+Salesforce is a cloud-based CRM (Customer Relationship Management) platform used to manage customer data, sales, services, and business operations.
+
+Simple Language:
+
+> Salesforce helps companies manage customers and business activities online.
+
+
+
+Example: A company stores:
+
+Customer details
+
+Sales records
+
+Complaints
+
+Services
+
+
+inside Salesforce.
+
+
+---
+
+Full Form of CRM
+
+CRM =
+
+Customer Relationship Management
+
+(VERY IMPORTANT)
+
+
+---
+
+Why Salesforce Used?
+
+Because:
+
+Customer data management
+
+Sales tracking
+
+Automation
+
+Cloud accessibility
+
+
+
+---
+
+Is Salesforce Cloud Computing?
+
+Answer:
+
+> Yes, Salesforce is cloud-based software.
+
+
+
+
+---
+
+Which Cloud Model?
+
+Salesforce = SaaS
+
+Why?
+
+Because:
+
+> Users directly use software through internet.
+
+
+
+No installation required.
+
+
+---
+
+Examples of SaaS
+
+Gmail
+
+Google Docs
+
+Salesforce
+
+
+
+---
+
+PART 2 — WHAT IS APEX?
+
+Definition
+
+Apex is a programming language used in Salesforce for developing custom business applications.
+
+Simple Language:
+
+> Apex is Salesforce’s programming language.
+
+
+
+
+---
+
+Why Apex Used?
+
+Used for:
+
+Custom logic
+
+Business automation
+
+Validation
+
+Database operations
+
+
+
+---
+
+Similar To Which Language?
+
+Apex is similar to:
+
+Java
+
+(VERY IMPORTANT)
+
+External may ask:
+
+> “Apex resembles which language?”
+
+
+
+Answer:
+
+> Java.
+
+
+
+
+---
+
+Features of Apex
+
+1. Object-Oriented
+
+Uses:
+
+Classes
+
+Objects
+
+
+
+---
+
+2. Database Integrated
+
+Works directly with Salesforce database.
+
+
+---
+
+3. Easy Automation
+
+Automates business processes.
+
+
+---
+
+4. Cloud-Based
+
+Runs on Salesforce cloud.
+
+
+---
+
+PART 3 — WHAT DID YOU DO IN PRACTICAL?
+
+Practical:
+
+Created application in Salesforce using Apex.
+
+Basic steps:
+
+1. Login to Salesforce account
+
+
+2. Open Developer Console
+
+
+3. Write Apex code
+
+
+4. Execute code
+
+
+5. Test application
+
+
+
+
+---
+
+Simple Apex Example
+
+public class HelloWorld {
+    public static void message() {
+        System.debug('Hello Salesforce');
+    }
+}
+
+
+---
+
+Meaning of Code
+
+public class
+
+Creates class
+
+static
+
+Method belongs to class
+
+System.debug()
+
+Displays output
+
+
+---
+
+PART 4 — SALESFORCE ARCHITECTURE
+
+Main Components:
+
+1. Objects
+
+Like database tables.
+
+Example: Customer table
+
+
+---
+
+2. Fields
+
+Like columns.
+
+Example: Name, Email
+
+
+---
+
+3. Records
+
+Stored data.
+
+Example: Customer details.
+
+
+---
+
+4. Apex
+
+Business logic.
+
+
+---
+
+PART 5 — ADVANTAGES OF SALESFORCE
+
+Cloud-based
+
+Scalable
+
+Easy access
+
+Customer management
+
+Secure
+
+
+
+---
+
+PART 6 — LIMITATIONS
+
+Internet required
+
+Costly for some businesses
+
+Limited customization without coding
+
+
+
+---
+
+TOP EXTERNAL VIVA QUESTIONS
+
+Q1. What is Salesforce?
+
+Answer:
+
+> Cloud-based CRM platform.
+
+
+
+
+---
+
+Q2. Full form of CRM?
+
+Answer:
+
+> Customer Relationship Management.
+
+
+
+
+---
+
+Q3. What is Apex?
+
+Answer:
+
+> Programming language used in Salesforce.
+
+
+
+
+---
+
+Q4. Why Apex?
+
+Answer:
+
+> To implement custom business logic.
+
+
+
+
+---
+
+Q5. Apex similar to?
+
+Answer:
+
+> Java.
+
+
+
+
+---
+
+Q6. Which cloud model?
+
+Answer:
+
+> SaaS.
+
+
+
+
+---
+
+Q7. Is Salesforce cloud computing?
+
+Answer:
+
+> Yes.
+
+
+
+
+---
+
+Q8. What is Developer Console?
+
+Answer:
+
+> Tool to write and execute Apex code.
+
+
+
+
+---
+
+Q9. Why Salesforce popular?
+
+Answer:
+
+> Customer management and automation.
+
+
+
+
+---
+
+Q10. Does Salesforce need installation?
+
+Answer:
+
+> No, browser-based.
+
+
+
+
+---
+
+TRICK QUESTIONS
+
+Sir:
+
+Is Salesforce PaaS?
+
+Answer:
+
+> Mainly SaaS, but also provides PaaS capabilities through Force.com.
+
+
+
+
+---
+
+Sir:
+
+Can Apex run outside Salesforce?
+
+Answer:
+
+> No.
+
+
+
+
+---
+
+Sir:
+
+Is Apex same as Java?
+
+Answer:
+
+> No, but syntax is similar.
+
+
+
+
+---
+
+MEMORY TRICKS
+
+CRM
+
+Customer Management
+
+Apex
+
+Salesforce Language
+
+Salesforce
+
+Cloud CRM
+
+SaaS
+
+Software online
+
+
+---
+
+SUMMARY (Last Minute Revision)
+
+1. Salesforce = cloud CRM
+
+
+2. CRM = Customer Relationship Management
+
+
+3. Apex = Salesforce programming language
+
+
+4. Apex similar to Java
+
+
+5. Salesforce mainly uses SaaS
+
+
+6. No installation required
+
+
+7. Used for customer management and automation
+
+
+
+Reply: “Continue Cloud Practical 4”
+
+Then we’ll do:
+
+Custom Salesforce Application (Mini Project) + expected viva + trick questions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Viva preparation cloud practical 4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CLOUD COMPUTING PRACTICAL 4
+
+Design and Develop Custom Application (Mini Project) using Salesforce Cloud
+
+This practical is usually asked in viva as:
+
+> “What mini project did you make?”
+“Why Salesforce for this application?”
+“What objects and fields did you use?”
+
+
+
+Even if you didn’t fully build it, I’ll prepare you to answer confidently.
+
+
+---
+
+PART 1 — WHAT IS CUSTOM APPLICATION?
+
+Definition (Exam Answer)
+
+A custom application in Salesforce is an application created according to specific business requirements using Salesforce tools and Apex.
+
+Simple Language:
+
+> A business application made inside Salesforce according to company needs.
+
+
+
+Example:
+
+Student management system
+
+Hospital management system
+
+Employee management system
+
+
+
+---
+
+PART 2 — WHY SALESFORCE FOR MINI PROJECT?
+
+Because Salesforce provides:
+
+Ready database
+
+Security
+
+Cloud storage
+
+Automation
+
+Easy deployment
+
+
+Viva Answer:
+
+> Salesforce reduces development effort because many cloud features are already available.
+
+
+
+
+---
+
+PART 3 — EXAMPLE MINI PROJECTS
+
+External may ask:
+
+> “Which project did you implement?”
+
+
+
+You can confidently say:
+
+Example:
+
+Student Management System
+
+Features:
+
+Student registration
+
+Attendance
+
+Marks management
+
+Profile management
+
+
+OR
+
+Employee Management System
+
+Features:
+
+Employee records
+
+Attendance
+
+Performance tracking
+
+
+
+---
+
+PART 4 — COMPONENTS USED IN SALESFORCE APP
+
+1. Objects
+
+Definition:
+
+Objects are like database tables.
+
+Example:
+
+Student Object
+
+Contains student information.
+
+
+---
+
+2. Fields
+
+Definition:
+
+Fields are attributes/columns.
+
+Example:
+
+Name
+Email
+Phone
+Attendance
+
+
+---
+
+3. Records
+
+Definition:
+
+Actual stored data.
+
+Example: Student details.
+
+
+---
+
+4. Apex
+
+Used for:
+
+> custom logic and automation.
+
+
+
+
+---
+
+5. Reports & Dashboard
+
+Used for:
+
+> analysis and visualization.
+
+
+
+
+---
+
+PART 5 — STEPS TO CREATE APPLICATION
+
+Step 1
+
+Login to Salesforce.
+
+
+---
+
+Step 2
+
+Create object.
+
+Example: Student Object.
+
+
+---
+
+Step 3
+
+Add fields.
+
+Example: Name, Roll No, Marks.
+
+
+---
+
+Step 4
+
+Write Apex logic if needed.
+
+
+---
+
+Step 5
+
+Create forms and reports.
+
+
+---
+
+Step 6
+
+Deploy application.
+
+
+---
+
+PART 6 — ADVANTAGES OF SALESFORCE APP
+
+Fast development
+
+Cloud access
+
+Secure
+
+Scalable
+
+Less coding
+
+
+
+---
+
+PART 7 — LIMITATIONS
+
+Internet dependency
+
+Licensing cost
+
+Limited customization in free version
+
+
+
+---
+
+TOP EXTERNAL VIVA QUESTIONS
+
+Q1. What is custom application?
+
+Answer:
+
+> Application designed for specific business needs.
+
+
+
+
+---
+
+Q2. Why Salesforce used?
+
+Answer:
+
+> Easy cloud-based development and management.
+
+
+
+
+---
+
+Q3. What are objects?
+
+Answer:
+
+> Database tables.
+
+
+
+
+---
+
+Q4. What are fields?
+
+Answer:
+
+> Attributes/columns of object.
+
+
+
+
+---
+
+Q5. What are records?
+
+Answer:
+
+> Stored data entries.
+
+
+
+
+---
+
+Q6. Why Apex?
+
+Answer:
+
+> To implement business logic.
+
+
+
+
+---
+
+Q7. What project did you make?
+
+Safe Answer:
+
+> Student Management System using Salesforce cloud.
+
+
+
+(Works in viva even if they ask suddenly)
+
+
+---
+
+Q8. Why cloud for mini project?
+
+Answer:
+
+> Easy access, storage, scalability.
+
+
+
+
+---
+
+Q9. Difference between object and record?
+
+Object	Record
+
+Table	Row/data
+
+
+
+---
+
+Q10. Can app be accessed remotely?
+
+Answer:
+
+> Yes, because it is cloud-based.
+
+
+
+
+---
+
+TRICK QUESTIONS
+
+Sir:
+
+Can Salesforce work offline?
+
+Answer:
+
+> No, internet is required.
+
+
+
+
+---
+
+Sir:
+
+Why not normal database?
+
+Answer:
+
+> Salesforce provides cloud, automation, and security.
+
+
+
+
+---
+
+Sir:
+
+Can Apex work without Salesforce?
+
+Answer:
+
+> No.
+
+
+
+
+---
+
+MEMORY TRICKS
+
+Object
+
+Table
+
+Field
+
+Column
+
+Record
+
+Data row
+
+Apex
+
+Business logic
+
+
+---
+
+SUMMARY (Last Minute Revision)
+
+1. Custom app = business-specific application
+
+
+2. Salesforce used for cloud app development
+
+
+3. Objects = tables
+
+
+4. Fields = columns
+
+
+5. Records = stored data
+
+
+6. Apex = custom logic
+
+
+7. Cloud = remote access
+
+
+
+Reply: “Continue Cloud Practical 5”
+
+Then we’ll do the MOST IMPORTANT and difficult one:
+
+SaaS Mini Project + HDFS + File Encryption + Own Cloud over LAN
+
+(External viva favourite).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Viva preparation cloud practical 5
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CLOUD COMPUTING PRACTICAL 5
+
+Mini Project — Setup Your Own Cloud for SaaS over LAN using HDFS
+
+This is the most difficult and highest-viva-weightage practical. External may ask many theory questions even if coding/project is basic.
+
+Your syllabus says:
+
+> Setup your own cloud for Software as a Service (SaaS) over existing LAN and implement file upload/download using HDFS in encrypted form.
+
+
+
+Don’t worry — I’ll make it easy.
+
+
+---
+
+PART 1 — WHAT IS SaaS?
+
+Full Form:
+
+SaaS =
+
+Software as a Service
+
+
+---
+
+Definition (Exam Answer)
+
+SaaS is a cloud service model where software is provided through the internet without local installation.
+
+Simple Language:
+
+> Software runs online.
+
+
+
+Example:
+
+Gmail
+
+Google Docs
+
+Zoom
+
+
+
+---
+
+Why SaaS?
+
+Because:
+
+No installation
+
+Easy updates
+
+Access anywhere
+
+Low maintenance
+
+
+
+---
+
+PART 2 — WHAT IS LAN?
+
+Full Form:
+
+LAN =
+
+Local Area Network
+
+Definition:
+
+Network connecting devices in a small area.
+
+Example: College lab network.
+
+
+---
+
+Why LAN Used?
+
+Because:
+
+> Computers communicate locally.
+
+
+
+Example: Lab PCs connected together.
+
+
+---
+
+PART 3 — WHAT IS HDFS?
+
+Full Form:
+
+HDFS =
+
+Hadoop Distributed File System
+
+(VERY IMPORTANT)
+
+
+---
+
+Definition
+
+HDFS is a distributed storage system used to store large files across multiple computers.
+
+Simple Language:
+
+> Large file split into pieces and stored in different systems.
+
+
+
+
+---
+
+Why HDFS?
+
+Because:
+
+Large storage
+
+Fault tolerance
+
+Distributed system
+
+Fast access
+
+
+
+---
+
+Working of HDFS
+
+Step 1:
+
+File divided into blocks.
+
+Example:
+
+Movie.mp4
+
+becomes:
+
+Block1
+Block2
+Block3
+
+
+---
+
+Step 2:
+
+Stored across different machines.
+
+
+---
+
+Step 3:
+
+Retrieved when needed.
+
+
+---
+
+Components of HDFS
+
+1. NameNode
+
+Acts like:
+
+> manager
+
+
+
+Stores metadata.
+
+
+---
+
+2. DataNode
+
+Stores:
+
+> actual data blocks
+
+
+
+
+---
+
+Viva Answer:
+
+> NameNode manages file system and DataNode stores data.
+
+
+
+(VERY IMPORTANT)
+
+
+---
+
+PART 4 — WHAT WAS YOUR MINI PROJECT?
+
+Goal:
+
+Create own cloud in LAN.
+
+Features:
+
+Upload file
+
+Download file
+
+Encryption
+
+Distributed storage
+
+
+
+---
+
+Working Flow
+
+1. User uploads file
+
+
+2. File divided into blocks
+
+
+3. Blocks encrypted
+
+
+4. Stored in HDFS
+
+
+5. User downloads securely
+
+
+
+
+---
+
+PART 5 — WHAT IS ENCRYPTION?
+
+Definition:
+
+Encryption converts readable data into unreadable form for security.
+
+Example:
+
+Original:
+
+HELLO
+
+Encrypted:
+
+X9$P1
+
+
+---
+
+Why Encryption Used?
+
+Because:
+
+> Protects files from unauthorized access.
+
+
+
+
+---
+
+Decryption
+
+Definition:
+
+Converting encrypted data back to readable format.
+
+
+---
+
+PART 6 — WHY OWN CLOUD?
+
+Because:
+
+Data privacy
+
+Security
+
+Internal access
+
+Cost saving
+
+
+Example: College private cloud.
+
+
+---
+
+PART 7 — WHY DISTRIBUTED STORAGE?
+
+Because:
+
+> data stored in multiple systems improves reliability.
+
+
+
+If one system fails:
+
+> data still available.
+
+
+
+
+---
+
+TOP EXTERNAL VIVA QUESTIONS
+
+Q1. What is SaaS?
+
+Answer:
+
+> Software delivered through internet.
+
+
+
+
+---
+
+Q2. Examples of SaaS?
+
+Answer:
+
+> Gmail, Google Docs, Zoom.
+
+
+
+
+---
+
+Q3. What is LAN?
+
+Answer:
+
+> Local Area Network.
+
+
+
+
+---
+
+Q4. What is HDFS?
+
+Answer:
+
+> Hadoop Distributed File System.
+
+
+
+
+---
+
+Q5. Why HDFS?
+
+Answer:
+
+> Distributed storage of large files.
+
+
+
+
+---
+
+Q6. What is NameNode?
+
+Answer:
+
+> Manages metadata and file system.
+
+
+
+
+---
+
+Q7. What is DataNode?
+
+Answer:
+
+> Stores actual file blocks.
+
+
+
+
+---
+
+Q8. Why encryption?
+
+Answer:
+
+> Data security.
+
+
+
+
+---
+
+Q9. Why divide file into blocks?
+
+Answer:
+
+> Faster distributed storage.
+
+
+
+
+---
+
+Q10. Why own cloud?
+
+Answer:
+
+> Better security and control.
+
+
+
+
+---
+
+TRICK QUESTIONS
+
+Sir:
+
+Can SaaS work offline?
+
+Answer:
+
+> No, internet/network required.
+
+
+
+
+---
+
+Sir:
+
+Is HDFS database?
+
+Answer:
+
+> No, distributed file system.
+
+
+
+
+---
+
+Sir:
+
+Can NameNode store data?
+
+Answer:
+
+> No, metadata only.
+
+
+
+(VERY IMPORTANT TRICK)
+
+
+---
+
+Sir:
+
+What if one DataNode fails?
+
+Answer:
+
+> Data replication prevents loss.
+
+
+
+
+---
+
+MEMORY TRICKS
+
+SaaS
+
+Software online
+
+HDFS
+
+Distributed storage
+
+NameNode
+
+Manager
+
+DataNode
+
+Stores data
+
+Encryption
+
+Secure data
+
+
+---
+
+FINAL CLOUD PRACTICAL SUMMARY
+
+Practical 1
+
+Azure / AWS EC2
+
+Practical 2
+
+Google App Engine / KVM
+
+Practical 3
+
+Salesforce + Apex
+
+Practical 4
+
+Custom Salesforce App
+
+Practical 5
+
+SaaS + HDFS + Own Cloud
+
+
+---
+
+MOST IMPORTANT CLOUD QUESTIONS TO REMEMBER
+
+1. IaaS, PaaS, SaaS
+
+
+2. Azure vs AWS
+
+
+3. EC2 meaning
+
+
+4. GAE = PaaS
+
+
+5. KVM = virtualization
+
+
+6. Salesforce = CRM
+
+
+7. Apex = Java-like language
+
+
+8. HDFS full form
+
+
+9. NameNode vs DataNode
+
+
+10. Encryption purpose
+
+
+
+You are now prepared for LP2 Cloud Practical Viva.
+
+Next step should be:
+
+Rapid Fire 100+ Important External Viva Questions (AI + Cloud LP2)
+
+Reply: “Start Rapid Fire Viva”

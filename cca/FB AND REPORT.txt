@@ -1,0 +1,526 @@
+Final frontend backend report
+FRONTEND AND BACKEND AND REPORT 6 EXPERT SYSTEMS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+READY-MADE VIVA ANSWER SHEET
+
+AI Practical — Expert Systems (LP2 Viva Ready)
+
+You can literally speak these answers in viva. I made them in a professional but easy way.
+
+
+---
+
+1) HOSPITAL / MEDICAL EXPERT SYSTEM
+
+Q: What is your project?
+
+Answer:
+
+> Sir, I implemented a Hospital Expert System in Python. It predicts possible disease based on symptoms entered by the user and provides basic advice.
+
+
+
+
+---
+
+FRONTEND (What to Say)
+
+Answer:
+
+> Frontend is the user interaction part where user enters symptoms like fever, cough, headache, and stomach pain through console input and receives disease prediction as output.
+
+
+
+Example:
+
+Do you have fever? yes
+Do you have cough? yes
+Possible Disease: Flu
+
+
+---
+
+BACKEND (Very Important)
+
+Answer:
+
+> Backend is implemented using Python conditional statements (if-elif-else). The system checks symptoms and applies predefined rules to predict disease.
+
+
+
+Example logic:
+
+if fever == "yes" and cough == "yes":
+    print("Possible Disease: Flu")
+
+Important Line:
+
+> It is a rule-based expert system.
+
+
+
+
+---
+
+REPORT EXPLANATION
+
+Objective:
+
+> To predict disease using symptoms.
+
+
+
+Algorithm:
+
+1. Start
+
+
+2. Take symptoms input
+
+
+3. Apply rules
+
+
+4. Predict disease
+
+
+5. Show advice
+
+
+6. Stop
+
+
+
+Conclusion:
+
+> System successfully predicts disease based on symptoms.
+
+
+
+
+---
+
+2) HELP DESK MANAGEMENT EXPERT SYSTEM
+
+Q: What is your project?
+
+Answer:
+
+> Sir, I implemented a Help Desk Expert System for solving common computer problems.
+
+
+
+
+---
+
+FRONTEND
+
+Answer:
+
+> Frontend takes user problem choice such as internet issue, printer issue, slow computer, or system not starting and displays solution.
+
+
+
+Example:
+
+1. Computer not starting
+2. Internet not working
+Enter problem number: 2
+Solution: Check router connection.
+
+
+---
+
+BACKEND
+
+Answer:
+
+> Backend uses if-elif-else conditions to match selected problem number with predefined technical solutions.
+
+
+
+Example:
+
+elif choice == 2:
+    print("Check router connection")
+
+
+---
+
+REPORT EXPLANATION
+
+Objective:
+
+> To provide troubleshooting solutions.
+
+
+
+Conclusion:
+
+> System gives quick technical support suggestions.
+
+
+
+
+---
+
+3) EMPLOYEE PERFORMANCE EVALUATION SYSTEM
+
+Q: What is your project?
+
+Answer:
+
+> Sir, I developed an Employee Performance Evaluation Expert System to evaluate employee performance.
+
+
+
+
+---
+
+FRONTEND
+
+Answer:
+
+> User enters attendance percentage, work quality, and punctuality.
+
+
+
+Example:
+
+Attendance: 95
+Work quality: excellent
+Punctuality: yes
+Performance: Outstanding
+
+
+---
+
+BACKEND
+
+Answer:
+
+> Backend evaluates employee performance using predefined rules.
+
+
+
+Example:
+
+if attendance > 90 and work_quality == "excellent":
+
+
+---
+
+REPORT EXPLANATION
+
+Objective:
+
+> To evaluate employee performance automatically.
+
+
+
+Conclusion:
+
+> System classifies performance efficiently.
+
+
+
+
+---
+
+4) STOCK MARKET TRADING EXPERT SYSTEM
+
+Q: What is your project?
+
+Answer:
+
+> Sir, I developed a Stock Market Expert System for investment advice.
+
+
+
+
+---
+
+FRONTEND
+
+Answer:
+
+> User enters stock price level and market trend.
+
+
+
+Example:
+
+Price: low
+Trend: up
+Advice: Buy stock
+
+
+---
+
+BACKEND
+
+Answer:
+
+> Backend checks market conditions using rule-based logic and suggests buy, sell, or hold.
+
+
+
+Example:
+
+if price == "low" and trend == "up":
+
+
+---
+
+REPORT EXPLANATION
+
+Objective:
+
+> To provide stock market decision support.
+
+
+
+Conclusion:
+
+> System provides investment guidance using predefined rules.
+
+
+
+
+---
+
+5) AIRLINE SCHEDULING & CARGO EXPERT SYSTEM
+
+Q: What is your project?
+
+Answer:
+
+> Sir, I implemented an Airline Cargo Scheduling Expert System.
+
+
+
+
+---
+
+FRONTEND
+
+Answer:
+
+> User enters cargo weight and urgency.
+
+
+
+Example:
+
+Weight: 1200
+Urgent: yes
+Schedule: Dedicated cargo aircraft
+
+
+---
+
+BACKEND
+
+Answer:
+
+> Backend uses decision rules to assign cargo transportation method.
+
+
+
+Example:
+
+if weight > 1000 and urgency == "yes":
+
+
+---
+
+REPORT EXPLANATION
+
+Objective:
+
+> To automate cargo scheduling.
+
+
+
+Conclusion:
+
+> System optimizes cargo transport decisions.
+
+
+
+
+---
+
+6) INFORMATION MANAGEMENT EXPERT SYSTEM
+
+Q: What is your project?
+
+Answer:
+
+> Sir, I implemented an Information Management Expert System that solves data-related problems.
+
+
+
+
+---
+
+FRONTEND
+
+Answer:
+
+> User selects problem type such as storage issue, backup problem, or security issue.
+
+
+
+Example:
+
+1. File storage issue
+2. Backup issue
+Enter choice: 2
+Solution: Use cloud backup
+
+
+---
+
+BACKEND
+
+Answer:
+
+> Backend maps problem number to corresponding solution using conditional logic.
+
+
+
+Example:
+
+elif choice == 2:
+
+
+---
+
+REPORT EXPLANATION
+
+Objective:
+
+> To solve information management problems.
+
+
+
+Conclusion:
+
+> System provides fast information-related solutions.
+
+
+
+COMMON QUESTIONS FOR ALL 6 EXPERT SYSTEMS
+
+Q: Why is it called an Expert System?
+
+Perfect Answer:
+
+> Because it mimics human expert decision-making using predefined rules and knowledge.
+
+
+
+
+---
+
+Q: What are components of Expert System?
+
+Answer:
+
+1. Knowledge Base
+
+
+2. Inference Engine
+
+
+3. User Interface
+
+
+
+
+---
+
+Q: What is frontend?
+
+Universal Answer:
+
+> The part where user interacts with the system through inputs and outputs.
+
+
+
+
+---
+
+Q: What is backend?
+
+Universal Answer:
+
+> The logic processing part implemented using Python conditions.
+
+
+
+
+---
+
+Q: Is database used?
+
+Safe Answer:
+
+> No sir, this implementation uses rule-based knowledge instead of database.
+
+
+
+
+---
+
+Q: Is this Machine Learning?
+
+Correct Answer:
+
+> No sir, this is a rule-based expert system.
+
+
+
+
+---
+
+LAST-MINUTE SUMMARY
+
+Frontend
+
+Input + Output
+
+Backend
+
+Python if-else logic
+
+Report
+
+Objective + Theory + Algorithm + Code + Output + Conclusion
+
+This is enough to answer confidently if sir asks “show frontend, backend and explain report” for any of the 6 expert systems.
